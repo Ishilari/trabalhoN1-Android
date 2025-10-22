@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/itensFragment">
+
+    <fragment
+        android:id="@+id/itensFragment"
+        android:name="com.example.lojadedoces.ui.ItensFragment"
+        android:label="Itens"
+        tools:layout="@layout/fragment_itens" />
+
+    <fragment
+        android:id="@+id/categoriasFragment"
+        android:name="com.example.lojadedoces.ui.CategoriasFragment"
+        android:label="Categorias"
+        tools:layout="@layout/fragment_categorias" />
+
+    <fragment
+        android:id="@+id/loginFragment"
+        android:name="com.example.lojadedoces.ui.LoginFragment"
+        android:label="Login"
+        tools:layout="@layout/fragment_login">
+        <action
+            android:id="@+id/action_loginFragment_to_registerFragment"
+            app:destination="@id/registerFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/registerFragment"
+        android:name="com.example.lojadedoces.ui.RegisterFragment"
+        android:label="Registro"
+        tools:layout="@layout/fragment_register" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.lojadedoces.ui.ProfileFragment"
+        android:label="Perfil"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/historyFragment"
+        android:name="com.example.lojadedoces.ui.HistoryFragment"
+        android:label="Histórico de Compras"
+        tools:layout="@layout/fragment_history" />
+
+</navigation>

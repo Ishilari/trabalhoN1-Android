@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "45143489083",
+    "project_id": "lojadedocesapp",
+    "storage_bucket": "lojadedocesapp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:45143489083:android:74b3a04171f8076a243a1e",
+        "android_client_info": {
+          "package_name": "com.example.lojadedoces"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBrCv26yeJwnuG_k6rRx7DkI9coBPQz7cY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
